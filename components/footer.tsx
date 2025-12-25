@@ -6,7 +6,7 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
           <div>
-            <h3 className="text-sm font-light tracking-wide">TOPO</h3>
+            <h3 className="text-sm font-light tracking-wide">OBOC Posters</h3>
             <p className="mt-4 text-sm text-muted-foreground">Custom posters for your favorite places</p>
           </div>
           <div>
@@ -26,11 +26,11 @@ export function Footer() {
           </div>
           <div>
             <h4 className="text-sm font-light tracking-wide">Contact</h4>
-            <p className="mt-4 text-sm text-muted-foreground">hello@topo.com</p>
+            <p className="mt-4 text-sm text-muted-foreground">hello@obocposters.com</p>
           </div>
         </div>
         <div className="mt-8 border-t border-border pt-8">
-          <p className="text-xs text-muted-foreground">© {new Date().getFullYear()} TOPO. All rights reserved.</p>
+          <p className="text-xs text-muted-foreground">© {new Date().getFullYear()} OBOC Posters. All rights reserved.</p>
         </div>
       </div>
     </footer>

@@ -8,8 +8,8 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "National Park Poster Generator - Custom Posters for Your Favorite Places",
-  description: "Create beautiful custom posters of your favorite places with our elegant poster generator",
+  title: "OBOC Posters - Custom Posters for Your Favorite Places",
+  description: "Create beautiful custom posters of your favorite places with OBOC Posters",
   generator: "v0.app",
   icons: {
     icon: [
